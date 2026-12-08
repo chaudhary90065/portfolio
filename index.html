@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shambhavi Chaudhary — Computer Science & AI/ML Engineering Case Studies, Internships, Education, and Achievements." />
+  <title>Shambhavi Chaudhary — Computer Science Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Entrance Sequence: Greeting -> Name -> Engineer Identity -->
+  <div class="intro-overlay" id="introOverlay" aria-hidden="true">
+    <div class="intro-inner">
+      <div class="intro-step intro-greet mono" id="introGreet">HELLO, VISITOR · WELCOME TO THE PORTFOLIO</div>
+      <div class="intro-step intro-name" id="introName">Shambhavi Chaudhary</div>
+      <div class="intro-step intro-role" id="introRole">
+        <span>Computer Science Engineer</span>
+        <span class="mono intro-slash">// AI · ML · Systems</span>
+        <span class="intro-caret"></span>
+      </div>
+      <button type="button" class="intro-skip mono" id="skipIntroBtn">Skip intro →</button>
+    </div>
+  </div>
+
+  <div class="progress-rail"><div class="progress-fill" id="progressFill"></div></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="wordmark">Shambhavi Chaudhary</a>
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#case-studies">Case Studies</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#recognition">Recognition</a>
+        <button type="button" class="nav-replay mono" id="replayIntroBtn" title="Replay greeting animation">Replay Intro</button>
+        <a href="resume.pdf" target="_blank" rel="noopener" class="nav-resume">Resume ↗</a>
+      </nav>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">Menu</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-kicker mono">COMPUTER SCIENCE ENGINEER · AI & MACHINE LEARNING · INDIA</div>
+      <h1>I build practical machine learning and software systems that solve grounded, real-world problems.</h1>
+      <p class="hero-lead">
+        I am a Computer Science & Engineering student at <strong>GITA Autonomous College</strong> (CGPA 9.42), previously a 3-year consecutive CSE branch topper during my Diploma at <strong>Government Women’s Polytechnic, Muzaffarpur</strong> (CGPA 9.24) and selected as a Junior Engineer at CEAT. My work focuses on taking messy, real-world challenges—rural civic reporting, livestock disease detection, and clinical ML evaluation—and engineering reliable, deployable solutions.
+      </p>
+
+      <div class="hero-links">
+        <a href="#case-studies" class="btn-solid">Read Project Case Studies ↓</a>
+        <a href="https://github.com/chaudhary90065" target="_blank" rel="noopener" class="btn-outline">GitHub (@chaudhary90065) ↗</a>
+        <a href="https://www.linkedin.com/in/shambhavi-chaudhary-baa8892a3" target="_blank" rel="noopener" class="btn-outline">LinkedIn ↗</a>
+        <a href="mailto:shambhavi90065@gmail.com" class="btn-outline">shambhavi90065@gmail.com</a>
+      </div>
+
+      <dl class="quick-ledger">
+        <div>
+          <dt class="mono">CURRENT FOCUS</dt>
+          <dd>AI & Machine Learning,  Full-Stack Web Development, IOT, Computer Vision</dd>
+        </div>
+        <div>
+          <dt class="mono">CORE LANGUAGES</dt>
+          <dd>Python, Java, C, TypeScript, JavaScript, SQL, HTML5, CSS</dd>
+        </div>
+        <div>
+          <dt class="mono">LANGUAGES SPOKEN</dt>
+          <dd>Hindi, English </dd>
+        </div>
+      </dl>
+    </section>
+
+    <hr class="divider container" />
+
+    <!-- Deep-Dive Project Case Studies -->
+    <section id="case-studies" class="section container">
+      <div class="section-header">
+        <div>
+          <span class="mono section-num">01 / ENGINEERING CASE STUDIES</span>
+          <h2>Selected Work — What I Built & Why It Matters</h2>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter case studies">
+          <button class="filter-pill active" data-filter="all">All (3)</button>
+          <button class="filter-pill" data-filter="civic-ai">Civic AI & Full-Stack</button>
+          <button class="filter-pill" data-filter="computer-vision">Computer Vision</button>
+          <button class="filter-pill" data-filter="ml-research">ML Research</button>
+        </div>
+      </div>
+
+      <div class="studies-stack" id="studiesStack">
+        <!-- Case Study 1 -->
+        <article class="case-study" data-category="civic-ai">
+          <div class="study-meta">
+            <span class="mono study-index">CASE STUDY 01 · CIVIC AI & FULL-STACK</span>
+            <span class="mono study-year">2026</span>
+          </div>
+          <h3>Janasakshi AI — Multilingual WhatsApp Civic Complaint Platform for Rural Citizens</h3>
+          <p class="study-subtitle">
+            Bridging the communication gap between rural citizens and local public authorities (roads, water, electricity) without requiring technical literacy or complex mobile apps.
+          </p>
+
+          <div class="study-columns">
+            <div class="study-block">
+              <h4 class="mono">HOW IT IS HELPFUL (REAL-WORLD IMPACT)</h4>
+              <p>
+                Rural residents often struggle to file formal infrastructure grievances due to language barriers, text-heavy government portals, and unclear departmental ownership. By operating directly inside <strong>WhatsApp</strong> and supporting regional languages—<strong>Hindi, Bhojpuri, and Maithili</strong>—citizens can report broken roads, water shortages, or power outages simply by sending a voice note, photo, video, or short message. Meanwhile, citizen incentives encourage participation and department dashboards hold local officers accountable.
+              </p>
+            </div>
+
+            <div class="study-block">
+              <h4 class="mono">WHAT I ACTUALLY BUILT & DID</h4>
+              <ul>
+                <li><strong>End-to-End WhatsApp & Web Architecture:</strong> Engineered the backend API and deployed both the web frontend and backend service (<code>jansakshi-back</code>) backed by a relational <strong>PostgreSQL</strong> database.</li>
+                <li><strong>Multimodal AI Pipeline with Gemini API:</strong> Integrated the Gemini API to transcribe spoken voice notes, translate regional dialects (Hindi, Bhojpuri, Maithili), and extract structured JSON payloads (issue category, urgency, location details).</li>
+                <li><strong>Automated Department Routing & Tracking:</strong> Built rule-and-AI routing logic to dispatch each structured complaint directly to the responsible civic department (Road, Water, or Electricity).</li>
+                <li><strong>Accountability & Engagement Features:</strong> Implemented a citizen reward system for verified reports alongside department-wise analytics dashboards to monitor officer resolution performance.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="study-footer">
+            <div class="stack-line">
+              <span class="mono">STACK:</span>
+              <span>TypeScript</span>
+              <span>JavaScript</span>
+              <span>Gemini API</span>
+              <span>WhatsApp API</span>
+              <span>PostgreSQL</span>
+            </div>
+            <div class="study-links">
+              <a href="https://github.com/chaudhary90065/JANASAKSHI_AI" target="_blank" rel="noopener">Inspect Repository (jansakshi-back) ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Case Study 2 -->
+        <article class="case-study" data-category="computer-vision">
+          <div class="study-meta">
+            <span class="mono study-index">CASE STUDY 02 · COMPUTER VISION & AGRITECH</span>
+            <span class="mono study-year">2026</span>
+          </div>
+          <h3>Pashu Swasthya Sahayak — Early Livestock Disease Detection from Field Photos</h3>
+          <p class="study-subtitle">
+            An accessible computer vision diagnostic tool that helps dairy farmers detect Lumpy Skin Disease in cattle early using smartphone images.
+          </p>
+
+          <div class="study-columns">
+            <div class="study-block">
+              <h4 class="mono">HOW IT IS HELPFUL (REAL-WORLD IMPACT)</h4>
+              <p>
+                Lumpy Skin Disease causes severe economic loss and herd mortality for small-scale farmers when symptoms go unnoticed until advanced stages, especially in rural areas with limited immediate access to veterinary specialists. <strong>Pashu Swasthya Sahayak</strong> gives farmers an instant, zero-cost preliminary screening tool in their browser—enabling faster isolation of infected cattle and timely veterinary intervention.
+              </p>
+            </div>
+
+            <div class="study-block">
+              <h4 class="mono">WHAT I ACTUALLY BUILT & DID</h4>
+              <ul>
+                <li><strong>Dataset Preparation & Model Training:</strong> Curated and processed a cattle-disease image dataset via Roboflow and trained a custom <strong>YOLOv8</strong> object detection model to localize and classify visible skin nodules and lesions.</li>
+                <li><strong>Image Preprocessing & Inference Pipeline:</strong> Used <strong>OpenCV</strong> and Python to handle image resizing, bounding-box rendering, and confidence scoring on user-uploaded cattle photographs.</li>
+                <li><strong>Cloud Deployment for Field Access:</strong> Built a lightweight, intuitive web interface using <strong>Streamlit</strong> and deployed it on Streamlit Cloud so anyone can test images without local setup.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="study-footer">
+            <div class="stack-line">
+              <span class="mono">STACK:</span>
+              <span>Python</span>
+              <span>YOLOv8</span>
+              <span>OpenCV</span>
+              <span>Streamlit</span>
+              <span>Roboflow</span>
+            </div>
+            <div class="study-links">
+              <a href="https://github.com/chaudhary90065/Pashu--Swasthya--Sahayak" target="_blank" rel="noopener">Inspect Repository (Pashu--Swasthya--Sahayak) ↗</a>
+            </div>
+          </div>
+        </article>
+
+        
+          </div>
+
+          
+            <div class="study-links">
+              <a href="https://github.com/chaudhary90065" target="_blank" rel="noopener">View GitHub Profile ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <hr class="divider container" />
+
+    <!-- Experience -->
+    <section id="experience" class="section container">
+      <div class="section-header">
+        <div>
+          <span class="mono section-num">02 / INTERNSHIPS & INDUSTRIAL TRAINING</span>
+          <h2>Practical Experience</h2>
+        </div>
+      </div>
+
+      <div class="ledger-list">
+        <div class="ledger-row">
+          <div class="ledger-date mono">NOV 2026 – DEC 2026<br /><span class="status-tag">UPCOMING</span></div>
+          <div class="ledger-main">
+            <h3>Artificial Intelligence in Space & Drone Technology Intern</h3>
+            <p class="org">Indian Space Lab</p>
+            <p>Working on AI applications in space and drone technology, applying Python and Machine Learning concepts to real-world aerospace problems.</p>
+          </div>
+        </div>
+
+        <div class="ledger-row">
+          <div class="ledger-date mono">SEP 2026 – OCT 2026</div>
+          <div class="ledger-main">
+            <h3>Data Science with Python Intern</h3>
+            <p class="org">BeeSkilled (AICTE)</p>
+            <p>Completed an internship in Data Science using Python, focusing on data analysis workflows, exploratory preprocessing, and Machine Learning modeling.</p>
+          </div>
+        </div>
+
+        <div class="ledger-row">
+          <div class="ledger-date mono">JUN 2026 – AUG 2026</div>
+          <div class="ledger-main">
+            <h3>Artificial Intelligence & Machine Learning Intern</h3>
+            <p class="org">EduSkills (AICTE, supported by Google)</p>
+            <p>Gained hands-on exposure to Artificial Intelligence and Machine Learning fundamentals through structured labs and applied exercises.</p>
+          </div>
+        </div>
+
+        <div class="ledger-row">
+          <div class="ledger-date mono">OCT 2023 – NOV 2023</div>
+          <div class="ledger-main">
+            <h3>Python Programming Intern</h3>
+            <p class="org">ITSPRING EDUTECH Pvt. Ltd.</p>
+            <p>Completed a 4-week industrial training in Python programming, building practical problem-solving skills through project-based tasks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider container" />
+
+    <!-- Education -->
+    <section id="education" class="section container">
+      <div class="section-header">
+        <div>
+          <span class="mono section-num">03 / EDUCATION</span>
+          <h2>Academic Record</h2>
+        </div>
+      </div>
+
+      <div class="ledger-list">
+        <div class="ledger-row">
+          <div class="ledger-date mono">2025 – 2028 (EXP.)</div>
+          <div class="ledger-main">
+            <h3>Bachelor of Technology (B.Tech) in Computer Science & Engineering</h3>
+            <p class="org">GITA Autonomous College, Bhubaneswar, India · <strong>CGPA: 9.42</strong></p>
+          </div>
+        </div>
+
+        <div class="ledger-row">
+          <div class="ledger-date mono">2022 – 2025</div>
+          <div class="ledger-main">
+            <h3>Diploma in Computer Science & Engineering</h3>
+            <p class="org">Government Women’s Polytechnic, Muzaffarpur, Bihar, India · <strong>CGPA: 9.24</strong></p>
+            <p>Ranked 1st in Computer Science & Engineering across all three academic years (2022–2025).</p>
+          </div>
+        </div>
+
+        <div class="ledger-row">
+          <div class="ledger-date mono">2021 – 2022</div>
+          <div class="ledger-main">
+            <h3>Secondary School (Class 10), BSEB</h3>
+            <p class="org">Upgraded High School, Khamhar, Samastipur, Bihar, India · <strong>88%</strong></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider container" />
+
+    <!-- Skills -->
+    <section id="skills" class="section container">
+      <div class="section-header">
+        <div>
+          <span class="mono section-num">04 / TECHNICAL CAPABILITIES</span>
+          <h2>Skills & Tools</h2>
+        </div>
+      </div>
+
+      <div class="skills-table">
+        <div class="skill-row">
+          <div class="skill-cat mono">PROGRAMMING LANGUAGES</div>
+          <div class="skill-val">Python, Java, C, TypeScript, JavaScript</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-cat mono">WEB & DATABASES</div>
+          <div class="skill-val">HTML, CSS, DBMS (Database Management Systems), SQL, PostgreSQL</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-cat mono">AI & MACHINE LEARNING</div>
+          <div class="skill-val">Artificial Intelligence (AI), Machine Learning (ML), Python for Machine Learning, Computer Vision, Tabular Modeling</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-cat mono">LIBRARIES & TOOLS</div>
+          <div class="skill-val">Scikit-learn, SHAP, OpenCV, YOLOv8, Streamlit, Git, GitHub</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-cat mono">CS FUNDAMENTALS</div>
+          <div class="skill-val">Object-Oriented Programming (OOP), Data Structures, Operating Systems (OS), Computer Organization & Architecture (COA)</div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider container" />
+
+    <!-- Achievements & Certifications -->
+    <section id="recognition" class="section container">
+      <div class="section-header">
+        <div>
+          <span class="mono section-num">05 / HONORS & CREDENTIALS</span>
+          <h2>Achievements & Certifications</h2>
+        </div>
+      </div>
+
+      <div class="two-col-editorial">
+        <div>
+          <h3 class="col-label mono">ACHIEVEMENTS</h3>
+          <ul class="editorial-list">
+            <li>
+              <strong>1st Rank, Smart Bihar Hackathon 2025 (Team Event)</strong> — Built <em>"Journey from Smoke to Ink"</em>, an industrial automation solution.
+            </li>
+            <li>
+              <strong>1st Rank, Startup Bihar 2024 (Foodbank Startup Ideathon)</strong> — Placed 1st among 100+ participating teams.
+            </li>
+            <li>
+              <strong>1st Rank in Computer Science & Engineering</strong> — Ranked 1st across all three years of Diploma (2022–2025).
+            </li>
+            <li>
+              <strong>Selected as Junior Engineer at CEAT</strong> — Offered role upon completing Diploma.
+            </li>
+            <li>
+              <strong>121 Rank in OJEE 2025</strong>-Ranked 121 in the Odisha Joint Entrance Examination (OJEE) for B.Tech admission.
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="col-label mono">CERTIFICATIONS</h3>
+          <ul class="editorial-list">
+            <li>
+              <strong>Industrial Automation (Industry 5.0)</strong> — IIT Patna (Score: 90%)
+            </li>
+            <li>
+              <strong>AI & ML Certification</strong> — EduSkills / AICTE (supported by Google)
+            </li>
+            <li>
+              <strong>Python Programming</strong> — Infosys Springboard
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Shambhavi Chaudhary</strong>
+        <p>Bihar, India · +91 91xxxxxxxx · <a href="mailto:shambhavi90065@gmail.com">shambhavi90065@gmail.com</a></p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/chaudhary90065" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/shambhavi-chaudhary-baa8892a3" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
